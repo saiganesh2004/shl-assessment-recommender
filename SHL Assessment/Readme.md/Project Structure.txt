@@ -1,0 +1,17 @@
+shl-assessment-recommender/
+├── api/
+│ └── main.py # FastAPI backend
+├── scraper/
+│ └── scrape_shl.py # SHL catalog scraper
+├── embeddings/
+│ └── build_embeddings.py # Embedding & FAISS index builder
+├── recommender/
+│ ├── engine.py # Retrieval logic
+│ └── balance.py # Recommendation balancing
+├── evaluation/
+│ └── recall_at_k.py # Evaluation metric
+├── frontend/
+│ └── app.py # Streamlit frontend
+├── requirements.txt
+├── run.sh
+└── README.md

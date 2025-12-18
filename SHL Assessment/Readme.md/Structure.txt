@@ -1,0 +1,17 @@
+SHL Product Catalog
+↓
+Web Scraping
+↓
+Structured Dataset
+↓
+Text Embeddings (Sentence Transformers)
+↓
+FAISS Vector Index
+↓
+Query Embedding
+↓
+Similarity Search
+↓
+Balanced Recommendations
+↓
+API / Frontend

@@ -1,0 +1,7 @@
+Step 3 Start Backend API
+
+uvicorn api.main:app --reload
+
+The API will be available at:
+
+http://localhost:8000

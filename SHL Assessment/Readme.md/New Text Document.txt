@@ -1,0 +1,10 @@
+
+---
+
+## ✅ What You Should Do Now
+1. Open **README.md** in your GitHub repository  
+2. Paste this content  
+3. Click **Commit changes**
+
+That’s it 🎉  
+If you want help with **deployment**, **SHL 2-page document**, or **interview prep**, just tell me.

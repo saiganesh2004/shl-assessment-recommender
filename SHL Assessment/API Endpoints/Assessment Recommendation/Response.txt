@@ -1,0 +1,15 @@
+json
+
+{
+  "recommended_assessments": [
+    {
+      "name": "Assessment Name",
+      "url": "https://www.shl.com/...",
+      "description": "Assessment description",
+      "test_type": ["Knowledge & Skills"],
+      "adaptive_support": "No",
+      "remote_support": "Yes",
+      "duration": 60
+    }
+  ]
+}
